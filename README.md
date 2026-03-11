@@ -1,6 +1,3 @@
-
-
-```markdown
 # Franz Swarm Plumbing System
 
 ## Overview
@@ -831,12 +828,12 @@ sequenceDiagram
 **The pipe is stateless.** No request depends on any previous request. Each request carries all the information needed to process it. The only server state is the pending annotation slots (ephemeral, cleaned up after 30 seconds) and SSE queue registrations.
 
 **Brains are external.** The plumbing makes no assumptions about what brains exist, what they do, how many there are, or what domain they operate in. The chess brains are one example. Any agent system can use the same plumbing.
-```
 
 
 
 
-```
+
+
 
 
 # Claude Opus 4 Prompts
@@ -1242,4 +1239,5 @@ Prioritize findings that would prevent the system from being used as a general-p
 
 I will now send you the system files.
 ```
+
 
